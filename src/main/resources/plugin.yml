@@ -1,0 +1,34 @@
+name: SimpleSpawn
+version: 1.0.0
+main: com.simplespawn.SimpleSpawn
+api-version: '1.21.11'
+author: Grok
+description: Simple spawn plugin with protection for Paper 1.21.11
+
+commands:
+  setspawn:
+    description: Установить точку спавна
+    usage: /setspawn
+    permission: simplespawn.setspawn
+  delspawn:
+    description: Удалить точку спавна
+    usage: /delspawn
+    permission: simplespawn.delspawn
+  spawn:
+    description: Телепортироваться на спавн
+    usage: /spawn
+    permission: simplespawn.spawn
+
+permissions:
+  simplespawn.setspawn:
+    description: Разрешение на установку спавна
+    default: op
+  simplespawn.delspawn:
+    description: Разрешение на удаление спавна
+    default: op
+  simplespawn.spawn:
+    description: Разрешение на телепортацию на спавн
+    default: true
+  simplespawn.bypass:
+    description: Игнорировать защиту спавна
+    default: op
